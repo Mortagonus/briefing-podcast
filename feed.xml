@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Market Briefing (Audio)</title>
+    <link>https://mortagonus.github.io/briefing-podcast/</link>
+    <atom:link href="https://mortagonus.github.io/briefing-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Eric&#x27;s daily Market Briefing as a two-host audio deep dive: the session, movers, earnings, research and sections. Private feed.</description>
+    <lastBuildDate>Fri, 11 Dec 2026 23:23:35 +0000</lastBuildDate>
+    <itunes:author>Eric Areiter</itunes:author>
+    <itunes:summary>Eric&#x27;s daily Market Briefing as a two-host audio deep dive: the session, movers, earnings, research and sections. Private feed.</itunes:summary>
+    <itunes:image href="https://mortagonus.github.io/briefing-podcast/cover.jpg"/>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:owner><itunes:name>Eric Areiter</itunes:name></itunes:owner>
+    <item>
+      <title>Market Briefing — Fri Dec 11, 2026</title>
+      <description>Audio edition of the 2026.12.11 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-11.m4a" length="35273217" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:46:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Thu Dec 10, 2026</title>
+      <description>Audio edition of the 2026.12.10 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-10.m4a" length="19588038" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:25:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Wed Dec 9, 2026</title>
+      <description>Audio edition of the 2026.12.09 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-09.m4a" length="38214915" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:50:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Tue Dec 8, 2026</title>
+      <description>Audio edition of the 2026.12.08 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-08.m4a" length="28493685" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:37:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Mon Dec 7, 2026</title>
+      <description>Audio edition of the 2026.12.07 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-07.m4a" length="32063094" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:42:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Watchlist Ideas (experimental) — Sun Dec 6, 2026</title>
+      <description>Experimental: two hosts debate bullish vs bearish stock and January 2028 LEAPS ideas from the Seeking Alpha watchlist for the coming week. Research discussion, not personal advice.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/wl-2026-12-06.m4a" length="41166131" type="audio/x-m4a"/>
+      <guid isPermaLink="false">wl-2026-12-06</guid>
+      <pubDate>Mon, 07 Dec 2026 01:27:31 +0000</pubDate>
+      <itunes:duration>0:54:14</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Sun Dec 6, 2026 (updated)</title>
+      <description>Audio edition of the 2026.12.06 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-06.m4a?v=3" length="44623566" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-06-r3</guid>
+      <pubDate>Mon, 07 Dec 2026 01:07:24 +0000</pubDate>
+      <itunes:duration>0:58:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Sat Dec 5, 2026 (updated)</title>
+      <description>Audio edition of the 2026.12.05 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-05.m4a?v=2" length="29874353" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-05-r2</guid>
+      <pubDate>Sun, 06 Dec 2026 02:21:00 +0000</pubDate>
+      <itunes:duration>0:39:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Fri Dec 4, 2026</title>
+      <description>Audio edition of the 2026.12.04 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-04.m4a" length="21687531" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:28:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Thu Dec 3, 2026</title>
+      <description>Audio edition of the 2026.12.03 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-03.m4a" length="35755158" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:47:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Market Briefing — Wed Dec 2, 2026</title>
+      <description>Audio edition of the 2026.12.02 Market Briefing.</description>
+      <enclosure url="https://mortagonus.github.io/briefing-podcast/episodes/2026-12-02.m4a" length="33600474" type="audio/x-m4a"/>
+      <guid isPermaLink="false">market-briefing-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 16:30:00 -0800</pubDate>
+      <itunes:duration>0:44:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
